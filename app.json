@@ -1,25 +1,46 @@
 {
   "expo": {
-    "name": "alarm",
-    "slug": "alarm",
+    "name": "KriyaFlow",
+    "slug": "practice",
+    "scheme": "practice",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
+    "backgroundColor": "#FAF3E6",
+    "platforms": [
+      "android"
+    ],
     "android": {
+      "package": "com.kishan.practice",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#3B2266",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.WRITE_SETTINGS"
+      ]
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-audio",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FAF3E6",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 280
+        }
+      ],
+      "./plugins/withReleaseSigning",
+      "./plugins/withLeanReleasePermissions",
+      "expo-splash-screen"
+    ]
   }
 }
