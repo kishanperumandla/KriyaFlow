@@ -39,3 +39,26 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Signing secrets: never commit. BACK THESE UP.
+keystore/
+keystore.properties
+
+# Gradle / Android build output (also inside modules/*/android/build)
+build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.keystore
+
+# Local tooling and editor state
+.claude/settings.local.json
+.idea/
+*.log
+
+# More env files
+.env
+
+# Test output
+coverage/
